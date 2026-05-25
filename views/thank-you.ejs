@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <%- include('partials/head') %>
+</head>
+
+<body>
+  <%- include('partials/header', { logoOnlyHeader: true }) %>
+
+  <main class="thank-you-page">
+    <section>
+      <div class="thank-you-content">
+        <div class="success-icon">&#10003;</div>
+        <h1>You're on the list!</h1>
+        <p class="thank-you-message">Thank you for joining the Find My Coach waitlist. We're excited to have you on board!</p>
+        
+        <div class="next-steps">
+          <h2>What happens next?</h2>
+          <div class="steps-list">
+            <div class="step-item">
+              <span class="step-icon">&#128231;</span>
+              <div>
+                <h3>Check your email</h3>
+                <p>We'll send you updates and exclusive content as we get closer to launch.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-icon">&#128241;</span>
+              <div>
+                <h3>Follow us on social media</h3>
+                <p>Stay connected and be the first to know about new features and updates.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-icon">&#127873;</span>
+              <div>
+                <h3>Enjoy early access perks</h3>
+                <p>As an early member, you'll get free premium access when we launch.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="thank-you-actions">
+          <a class="btn btn-primary" href="/">Back to Home</a>
+          <a class="btn btn-outline" href="https://www.instagram.com/findmycoach.official/" target="_blank" rel="noopener">Follow on Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <script src="/script.js"></script>
+  <%- include('partials/analytics') %>
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "findmycoach",
+  "version": "1.0.0",
+  "description": "Find My Coach - Connecting athletes with coaches in Kuala Lumpur",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js"
+  },
+  "keywords": [
+    "coaching",
+    "sports",
+    "athletes"
+  ],
+  "author": "Find My Coach",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1"
+  }
+}

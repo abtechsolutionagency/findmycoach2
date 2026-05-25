@@ -1,0 +1,25 @@
+<header class="site-header">
+  <div class="logo">
+    <a href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;gap:0;">
+      <img class="logo-img" src="/images/logo/findmycoachlogo.jpg" alt="Find My Coach logo">
+      <% if (typeof logoOnlyHeader === 'undefined' || !logoOnlyHeader) { %>
+      <div>
+        <p class="brand-name">Find My Coach</p>
+        <p class="brand-tagline">Coaching Made Easy</p>
+      </div>
+      <% } %>
+    </a>
+  </div>
+  <nav class="main-nav" id="main-nav">
+    <a href="/"<%= activePage === 'home' ? ' class="active"' : '' %>>Home</a>
+    <a href="/#about">About</a>
+    <a href="/#faq">FAQ</a>
+    <a href="/#contact">Contact</a>
+    <a class="btn btn-ghost" href="/#early-access">Join Waitlist</a>
+  </nav>
+  <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
