@@ -4,8 +4,8 @@
   "description": "Find My Coach - Connecting athletes with coaches in Kuala Lumpur",
   "main": "server.js",
   "scripts": {
-    "start": "node --env-file-if-exists=.env server.js",
-    "dev": "node --env-file-if-exists=.env --watch server.js"
+    "start": "node initiate && node --env-file-if-exists=.env server.js",
+    "dev": "node initiate && node --env-file-if-exists=.env --watch server.js"
   },
   "keywords": [
     "coaching",
